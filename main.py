@@ -32,7 +32,7 @@ def load_models():
         index_name = PINECONE_INDEX_NAME,
         embedding  = embedding_model
     )
-    llm = ChatGroq(model_name='llama-3.1-8b-instant')
+    llm = ChatGroq(model="openai/gpt-oss-20b")
     return vectorstore, llm
 
 
